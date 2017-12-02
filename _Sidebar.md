@@ -1,1 +1,1 @@
-1
+This wiki hopes to help you!
