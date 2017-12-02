@@ -1,6 +1,7 @@
 # Utils
 > this page will teach you how to play these Utils  
 
+## Simple
 ### TitleUtils
 > This util can Easy to send a title
 ```
@@ -43,3 +44,28 @@ Entity[] getNearbyEntitiesArrays(Location loc, double radius)
 // This method will return a List<Player>
 List<Player> getNearbyPlayersList(Location loc, double radius)
 ```
+### BaiduAPIUtils
+### BasicUtils
+### BookUtils
+### BungeeCordUtils
+### FileUtils
+### InventoryUtils
+### ItemStackUtils
+### MathUtils
+### NameTagUtils
+### NPCUtils
+### SkinUtils
+### String Utils
+### TimeUtils
+## Serializer
+### BukkitObjectSerializerUtils
+### EffectsSerializerUtils
+### ItemSerializerUtils
+## Reflection
+### ReflectionUtils
+### ConstructorFilter
+### FieldFilter
+### MethodFilter
+## NMS(net.minecraft.server)
+### NMSUtils
+### NBTUtils
