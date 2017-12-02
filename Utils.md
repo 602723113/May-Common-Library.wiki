@@ -1,6 +1,3 @@
-# Utils
-> this page will teach you how to play these Utils  
-
 ## Simple
 > this branch is about simple utils  
 
@@ -59,12 +56,16 @@ List<Player> getNearbyPlayersList(Location loc, double radius)
 #### SkinUtils
 #### String Utils
 #### TimeUtils
+***
+
 ## Serializer
 > this branch is about serializer utils   
 
 #### BukkitObjectSerializerUtils
 #### EffectsSerializerUtils
 #### ItemSerializerUtils  
+
+***
 
 ## Reflection
 > this branch is about reflect utils  
@@ -73,6 +74,8 @@ List<Player> getNearbyPlayersList(Location loc, double radius)
 #### ConstructorFilter
 #### FieldFilter
 #### MethodFilter  
+
+***
 
 ## NMS(net.minecraft.server)
 > this branch is about nms utils  
