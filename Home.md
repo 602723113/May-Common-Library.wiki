@@ -4,4 +4,5 @@ Welcome to the May-Common-Library wiki!
 - [Advancement](https://github.com/602723113/May-Common-Library/wiki/Advancement)
 - [Tellraw](https://github.com/602723113/May-Common-Library/wiki/Tellraw)
 - [Pager](https://github.com/602723113/May-Common-Library/wiki/Pager)
+- [ServerPing](https://github.com/602723113/May-Common-Library/wiki/ServerPing)
 - [Utils](https://github.com/602723113/May-Common-Library/wiki/Utils)
