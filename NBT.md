@@ -8,9 +8,12 @@ But this util has done a lot of work for you, you don't need to use reflection a
 TagCompound compound = new TagCompound()
         .putInt("int", 123)
         .putString("string", "§6Test?");
-// TagCompound compound = NBTUtils.getItemStackNBT(itemStack) // if you don't want to over ride the nbt, then you can use NBTUtils.getItemStackNBT()
+
+// if you don't want to over ride the nbt, then you can use NBTUtils.getItemStackNBT()
+// TagCompound compound = NBTUtils.getItemStackNBT(itemStack)
 //      .putInt("int", 123)
 //      .putString("string", "§6Test?");
+
 Object nbtTag = compound.build();
 System.out.println(nbtTag);
 ItemStack itemStack2 = NBTUtils.setItemStackNBT(nbtTag, itemStack);
