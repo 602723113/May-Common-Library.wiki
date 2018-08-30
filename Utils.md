@@ -43,7 +43,6 @@ Entity[] getNearbyEntitiesArrays(Location loc, double radius)
 // This method will return a List<Player>
 List<Player> getNearbyPlayersList(Location loc, double radius)
 ```
-#### BaiduAPIUtils
 #### BasicUtils
 #### BookUtils
 #### BungeeCordUtils
@@ -52,8 +51,6 @@ List<Player> getNearbyPlayersList(Location loc, double radius)
 #### ItemStackUtils
 #### MathUtils
 #### NameTagUtils
-#### NPCUtils
-#### SkinUtils
 #### String Utils
 #### TimeUtils
 ***
@@ -63,8 +60,14 @@ List<Player> getNearbyPlayersList(Location loc, double radius)
 
 #### BukkitObjectSerializerUtils
 #### EffectsSerializerUtils
-#### ItemSerializerUtils  
+#### ItemSerializerUtils 
+> When we want to save the items to a sql server, we need to serialize items to string, so this util can deal with it easily
+```
+ItemStack[] items = // your items;
+String base64ItemData = ItemSerializerUtils.toBase64(items);
 
+ItemStack[] dataToItems = ItemSerializerUtils.fromBase64(base64ItemData);
+```
 ***
 
 ## Reflection
