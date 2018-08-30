@@ -48,4 +48,4 @@ The output will like this
 	Damage: 0 s
 }
 ```
-Yeah it just a mojangson stirng..
+Yeah it just a mojangson..
