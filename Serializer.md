@@ -28,7 +28,7 @@ ItemStack[] dataToItems = ItemSerializerUtils.fromBase64(base64ItemData);
 ## ItemSerializer
 > This util is in the tellraw module, it can convert an item to json, and you can save it or load it
 ```
-String json = ItemSerializer.getItemStackJson(itemStack);
+String mojangson = ItemSerializer.getItemStackJson(itemStack);
 ```
 The output will like this  
 ```
@@ -48,4 +48,12 @@ The output will like this
 	Damage: 0 s
 }
 ```
-Yeah it just a mojangson..
+Yeah it just a mojangson..  
+
+BTW... if i want to load it, how can i do that?
+```
+ItemStack itemStack = player.getItemInHand();
+String mojangson = ItemSerializer.getItemStackJson(itemStack);
+ItemStack itemStackFromMojangson = ItemSerializer.loadItemStackJson(mojangson);
+```
+##### if you System.out.print(itemStack.equals(itemStackFromMojangson)), that will return true!
