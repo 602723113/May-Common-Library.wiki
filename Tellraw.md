@@ -19,3 +19,6 @@ tellraw.send(player);
 ![HoverMessage](https://i.loli.net/2018/08/28/5b84bccf714eb.png)
 ![SuggestCommand](https://i.loli.net/2018/08/28/5b84bcee845c0.png)
 ![RunCommand](https://i.loli.net/2018/08/28/5b84bcf95dbb5.png)
+![ShowItem](https://ws1.sinaimg.cn/large/a1da86degy1fvc8w02k05j20na04v75m.jpg)
+![OpenUrl](https://ws1.sinaimg.cn/large/a1da86degy1fvc8vztdyxj20o60efjyg.jpg)
+![ShowEntity](https://ws1.sinaimg.cn/large/a1da86degy1fvc8vvm4m2j20cz02jaa8.jpg)
