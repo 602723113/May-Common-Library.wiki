@@ -26,7 +26,7 @@ ItemStack[] dataToItems = ItemSerializerUtils.fromBase64(base64ItemData);
 ```
 
 ## ItemSerializer
-> This util is in the tellraw module, it can convert an item to json, and you can save it or load it
+> This util is in the common module, it can convert an item to json, and you can save it or load it
 ```
 String mojangson = ItemSerializer.getItemStackJson(itemStack);
 ```
