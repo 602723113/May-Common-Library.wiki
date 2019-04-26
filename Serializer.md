@@ -56,4 +56,4 @@ ItemStack itemStack = player.getItemInHand();
 String mojangson = ItemSerializer.getItemStackJson(itemStack);
 ItemStack itemStackFromMojangson = ItemSerializer.loadItemStackJson(mojangson);
 ```
-WARN: **if you System.out.print(itemStack.equals(itemStackFromMojangson)), that will return true!**
+WARN: **if you System.out.print(itemStack.equals(itemStackFromMojangson)), it will return true!**
